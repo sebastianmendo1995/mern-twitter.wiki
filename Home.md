@@ -1,3 +1,3 @@
 Welcome to the mern-twitter wiki!
 
-(Mern-Twitter)[https://serene-bastion-09149.herokuapp.com/]
+* [Mern Twitter Link](https://serene-bastion-09149.herokuapp.com/)
